@@ -132,8 +132,6 @@
 
 ## 📊 GitHub Statistics
 
-## 📊 GitHub Statistics
-
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=vsr2414&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vsr2414&layout=compact&theme=tokyonight&hide_border=true" height="180" />
@@ -145,14 +143,6 @@
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=vsr2414&theme=tokyo-night&hide_border=true" width="95%" />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vsr2414&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph"/>
 </p>
 
 ---
