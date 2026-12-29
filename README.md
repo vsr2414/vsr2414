@@ -1,4 +1,3 @@
-```markdown
 <h1 align="center">👋 Hi, I'm Visitha</h1>
 
 <h3 align="center">
@@ -175,4 +174,3 @@
 <p align="center">
   <i>"Striving to build scalable, user-focused software with clean code and creative vision."</i>
 </p>
-```
